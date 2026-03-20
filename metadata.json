@@ -1,0 +1,5 @@
+{
+  "name": "Lumina Portrait Studio",
+  "description": "High-definition AI portrait generation focusing on realism and professional photography aesthetics. Supports Gemini 3.1 and OpenAI DALL-E 3.",
+  "requestFramePermissions": []
+}
